@@ -3,212 +3,250 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#285b42">
+  <meta name="theme-color" content="#244b38">
   <meta name="description" content="شرایط و شیوهٔ عضویت در باشگاه کتاب‌خوانی رویش">
   <title>باشگاه کتاب‌خوانی رویش | آیین‌نامه عضویت</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Estedad:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <style>
     :root {
-      --forest: #285b42;
-      --forest-deep: #1d4632;
-      --leaf: #6f9e70;
-      --leaf-light: #e8f0e5;
-      --mint: #f1f6ed;
-      --cream: #fbf9f2;
-      --paper: #fffefa;
-      --ink: #2e3931;
-      --muted: #69766c;
-      --line: #e5eadd;
-      --gold: #bd9857;
-      --shadow: 0 14px 38px rgba(36, 73, 48, .075);
+      --forest: #244b38;
+      --forest-deep: #173a2b;
+      --forest-mid: #35694b;
+      --leaf: #73966f;
+      --leaf-light: #dce8d5;
+      --sage: #b8c9ad;
+      --mint: #e8eee1;
+      --cream: #f0e8d7;
+      --cream-deep: #e5d8bd;
+      --ink: #26382d;
+      --muted: #596b5d;
+      --line: #cbd8c5;
+      --gold: #b89456;
+      --shadow: 0 14px 38px rgba(20, 54, 37, .13);
     }
+
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
+
     body {
       margin: 0;
       color: var(--ink);
       background:
-        radial-gradient(circle at 5% 9%, rgba(169, 199, 157, .28), transparent 23rem),
-        radial-gradient(circle at 96% 34%, rgba(213, 225, 195, .32), transparent 25rem),
-        linear-gradient(180deg, #f7f7ee 0%, var(--cream) 38%, #f7f8f1 100%);
-      font-family: Tahoma, "Segoe UI", Arial, sans-serif;
+        radial-gradient(ellipse at 8% 8%, rgba(181, 202, 166, .45), transparent 28rem),
+        radial-gradient(ellipse at 96% 42%, rgba(117, 153, 111, .20), transparent 30rem),
+        linear-gradient(145deg, #dce7d7 0%, #e9eadb 48%, #d7e3d2 100%);
+      font-family: "Estedad", "Vazirmatn", Tahoma, sans-serif;
       font-size: 16px;
-      line-height: 2.05;
+      font-weight: 500;
+      line-height: 2;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
     }
+
     .hero {
       position: relative;
       overflow: hidden;
       padding: 48px 20px 76px;
       text-align: center;
-      color: #fff;
+      color: #f8f2e5;
       background:
-        radial-gradient(ellipse at 15% 0%, rgba(255,255,255,.12), transparent 24rem),
-        linear-gradient(132deg, #1e4b35 0%, #2d6847 52%, #56865b 100%);
+        radial-gradient(ellipse at 15% 0%, rgba(225, 235, 213, .15), transparent 24rem),
+        linear-gradient(132deg, #173a2b 0%, #28563b 54%, #527a50 100%);
       border-radius: 0 0 42px 42px;
-      box-shadow: 0 18px 44px rgba(31, 76, 50, .18);
+      box-shadow: 0 18px 44px rgba(25, 65, 42, .24);
     }
+
     .hero::before, .hero::after {
       content: "";
       position: absolute;
       pointer-events: none;
-      border: 1px solid rgba(255,255,255,.13);
+      border: 1px solid rgba(241, 238, 219, .18);
       border-radius: 50%;
     }
+
     .hero::before {
       width: 260px; height: 260px;
       top: -155px; right: -65px;
-      box-shadow: 0 0 0 24px rgba(255,255,255,.025), 0 0 0 50px rgba(255,255,255,.02);
+      box-shadow: 0 0 0 24px rgba(255,255,255,.035), 0 0 0 50px rgba(255,255,255,.025);
     }
+
     .hero::after {
       width: 210px; height: 210px;
       bottom: -155px; left: 6%;
-      box-shadow: 0 0 0 22px rgba(255,255,255,.025), 0 0 0 45px rgba(255,255,255,.02);
+      box-shadow: 0 0 0 22px rgba(255,255,255,.035), 0 0 0 45px rgba(255,255,255,.025);
     }
+
     .hero-inner { position: relative; z-index: 1; }
+
     .organizer {
       margin: 0 auto 16px;
-      color: #e4eddf;
-      font-size: 14px;
-      letter-spacing: .1px;
+      color: #e2ead9;
+      font-size: 15px;
+      font-weight: 600;
     }
+
     .emblem {
-      width: 76px; height: 76px;
+      width: 78px; height: 78px;
       display: grid; place-items: center;
       margin: 0 auto 10px;
-      border: 1px solid rgba(255,255,255,.3);
+      border: 1px solid rgba(242, 239, 220, .36);
       border-radius: 26px 26px 26px 8px;
-      background: rgba(255,255,255,.11);
-      box-shadow: inset 0 1px 0 rgba(255,255,255,.14), 0 10px 24px rgba(0,0,0,.08);
-      font-size: 39px;
+      background: rgba(232, 238, 220, .13);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.16), 0 10px 24px rgba(0,0,0,.12);
+      font-size: 40px;
       transform: rotate(-3deg);
     }
+
     h1 {
       margin: 9px 0 0;
-      font-size: clamp(30px, 5.5vw, 45px);
+      font-size: clamp(30px, 5.5vw, 46px);
+      font-weight: 900;
       line-height: 1.5;
-      letter-spacing: -.6px;
-      text-shadow: 0 3px 15px rgba(0,0,0,.14);
+      letter-spacing: -.5px;
+      text-shadow: 0 3px 15px rgba(0,0,0,.18);
     }
+
     .hero-rule {
-      width: 76px; height: 3px;
+      width: 82px; height: 4px;
       margin: 18px auto 0;
       border-radius: 10px;
-      background: linear-gradient(90deg, transparent, #e4c98e, transparent);
+      background: linear-gradient(90deg, transparent, #d9c18d, transparent);
     }
+
     .container { width: min(900px, calc(100% - 34px)); margin: 0 auto; }
+
     .welcome {
       position: relative;
       margin: -34px auto 30px;
       padding: 27px clamp(19px, 4vw, 38px);
       max-width: 790px;
       text-align: center;
-      background: var(--paper);
-      border: 1px solid rgba(222, 232, 216, .95);
+      background: linear-gradient(135deg, #f1e9d8 0%, #e8e4cf 100%);
+      border: 1px solid #c9d4bd;
       border-radius: 24px;
       box-shadow: var(--shadow);
     }
+
     .welcome::before {
       content: "";
       position: absolute;
       top: 0; left: 15%; right: 15%;
-      height: 3px;
+      height: 4px;
       border-radius: 0 0 8px 8px;
       background: linear-gradient(90deg, transparent, var(--leaf), var(--gold), var(--leaf), transparent);
     }
+
     .welcome p { margin: 7px 0; }
-    .welcome p:first-child { color: var(--forest); font-weight: 700; font-size: 18px; }
-    .welcome p:last-child { color: var(--muted); font-size: 14px; margin-top: 14px; }
+    .welcome p:first-child { color: var(--forest); font-weight: 800; font-size: 19px; }
+    .welcome p:last-child { color: var(--muted); font-size: 15px; margin-top: 14px; }
+
     main { padding: 0 0 54px; }
+
     .section {
       position: relative;
-      margin: 17px 0;
-      padding: 23px clamp(18px, 4vw, 34px) 24px;
+      margin: 18px 0;
+      padding: 24px clamp(18px, 4vw, 35px) 25px;
       overflow: hidden;
-      background: linear-gradient(115deg, rgba(245, 249, 241, .72), var(--paper) 42%);
-      border: 1px solid var(--line);
-      border-radius: 21px;
-      box-shadow: 0 7px 23px rgba(42, 73, 48, .045);
+      background: linear-gradient(120deg, #eee8d8 0%, #e6eadb 58%, #e1e9d9 100%);
+      border: 1.5px solid #bdcdb8;
+      border-radius: 22px;
+      box-shadow: 0 8px 24px rgba(31, 69, 43, .10);
       transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
     }
+
     .section::before {
       content: "";
       position: absolute;
       top: 0; bottom: 0; right: 0;
-      width: 5px;
-      background: linear-gradient(180deg, #4e855b, #9bbd8e 65%, #d7c28d);
-      opacity: .9;
+      width: 6px;
+      background: linear-gradient(180deg, #35694b, #8eaa7e 65%, #c4a66d);
     }
+
     .section:hover {
       transform: translateY(-2px);
-      border-color: #d2e0cf;
-      box-shadow: 0 12px 28px rgba(42, 73, 48, .075);
+      border-color: #9eb69b;
+      box-shadow: 0 13px 30px rgba(31, 69, 43, .14);
     }
+
     h2 {
       display: flex;
       align-items: center;
-      gap: 9px;
-      margin: 0 0 13px;
-      padding: 0 0 11px;
+      gap: 10px;
+      margin: 0 0 14px;
+      padding: 0 0 12px;
       color: var(--forest);
-      font-size: 20px;
+      font-size: 21px;
+      font-weight: 900;
       line-height: 1.8;
-      border-bottom: 1px solid #e9eee4;
+      border-bottom: 1px solid #cbd7c4;
     }
+
     h2 .heading-text { display: inline; }
-    p { margin: 8px 0; }
-    ul, ol { margin: 8px 0; padding-right: 25px; }
-    li { padding-right: 3px; margin: 5px 0; }
-    li::marker { color: #65916a; }
-    ol li::marker { color: var(--gold); font-weight: 700; }
+    p { margin: 9px 0; }
+    ul, ol { margin: 9px 0; padding-right: 25px; }
+    li { padding-right: 3px; margin: 6px 0; }
+    li::marker { color: #527d55; }
+    ol li::marker { color: #a17d43; font-weight: 800; }
+
     .reminder {
-      margin: 14px 0 12px;
-      padding: 9px 14px;
-      color: var(--forest-deep);
-      background: #edf4e9;
-      border-right: 3px solid #77a477;
-      border-radius: 10px;
-      font-weight: 700;
+      margin: 15px 0 13px;
+      padding: 10px 15px;
+      color: #244b38;
+      background: #d6e4d0;
+      border-right: 4px solid #638b61;
+      border-radius: 11px;
+      font-weight: 800;
     }
+
     .closing {
-      margin: 26px auto 0;
-      padding: 28px clamp(18px, 4vw, 36px);
+      margin: 27px auto 0;
+      padding: 29px clamp(18px, 4vw, 36px);
       text-align: center;
-      color: #fff;
-      background: linear-gradient(135deg, #285b42, #477a51);
-      border-radius: 24px;
-      box-shadow: 0 14px 32px rgba(38, 84, 53, .14);
+      color: #f8f2e5;
+      background: linear-gradient(135deg, #204832, #47734a);
+      border: 1px solid rgba(238, 232, 211, .25);
+      border-radius: 25px;
+      box-shadow: 0 15px 34px rgba(27, 67, 43, .20);
     }
+
     .closing p { margin: 7px 0; }
     .closing .slogan {
       margin-top: 16px;
-      color: #f3e6c8;
-      font-weight: 700;
-      font-size: 18px;
+      color: #f0dfb8;
+      font-weight: 800;
+      font-size: 19px;
     }
+
     footer {
       padding: 22px 16px 32px;
       text-align: center;
       color: var(--forest);
-      font-weight: 700;
-      font-size: 14px;
+      font-weight: 800;
+      font-size: 15px;
     }
-    footer span { display: block; font-size: 23px; margin-bottom: 2px; }
+
+    footer span { display: block; font-size: 24px; margin-bottom: 2px; }
+
     @media (max-width: 600px) {
-      body { font-size: 14px; line-height: 1.98; }
+      body { font-size: 15px; line-height: 2; }
       .hero { padding: 38px 16px 62px; border-radius: 0 0 29px 29px; }
-      .emblem { width: 66px; height: 66px; font-size: 34px; border-radius: 22px 22px 22px 7px; }
-      .organizer { font-size: 12px; }
+      .emblem { width: 67px; height: 67px; font-size: 35px; border-radius: 22px 22px 22px 7px; }
+      .organizer { font-size: 13px; }
       .container { width: min(100% - 24px, 900px); }
       .welcome { margin-top: -28px; padding: 23px 17px; border-radius: 19px; }
-      .welcome p:first-child { font-size: 16px; }
-      .section { margin: 13px 0; padding: 18px 17px 20px; border-radius: 17px; }
-      h2 { font-size: 17px; gap: 7px; }
+      .welcome p:first-child { font-size: 17px; }
+      .section { margin: 14px 0; padding: 19px 17px 21px; border-radius: 18px; }
+      h2 { font-size: 18px; gap: 7px; }
       ul, ol { padding-right: 21px; }
-      .closing { padding: 24px 17px; border-radius: 19px; }
-      .closing .slogan { font-size: 16px; }
+      .closing { padding: 24px 17px; border-radius: 20px; }
+      .closing .slogan { font-size: 17px; }
     }
+
     @media print {
-      body { background: #fff; }
-      .hero, .closing { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+      body { background: #dce7d7 !important; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+      .hero, .closing, .section, .welcome { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
       .section, .welcome { box-shadow: none; break-inside: avoid; }
       .section:hover { transform: none; }
     }
@@ -223,14 +261,12 @@
       <div class="hero-rule"></div>
     </div>
   </header>
-
   <div class="container">
     <section class="welcome">
       <p>سلام و خوش‌آمدید به باشگاه کتاب‌خوانی رویش! 🌱</p>
       <p>خیلی خوشحالیم که می‌خواهید به جمع «رویش» بپیوندید. سپاس‌گزاریم که برای همراهی با ما و گسترش فرهنگ کتاب‌خوانی قدم برداشتید. امیدواریم در کنار هم روزهای پرباری داشته باشیم.</p>
       <p>قبل از ثبت‌نام، لطفاً شرایط و شیوهٔ فعالیت باشگاه را مطالعه کنید تا با برنامه‌ها و قوانین آن آشنا شوید.</p>
     </section>
-
     <main>
       <section class="section">
         <h2>📚 <span class="heading-text">۱. کتاب، انتخاب شماست!</span></h2>
@@ -241,7 +277,6 @@
           <li>کتاب‌های چاپی، الکترونیکی و صوتی همگی پذیرفته می‌شوند.</li>
         </ul>
       </section>
-
       <section class="section">
         <h2>📖 <span class="heading-text">۲. قدم‌های کوچک، استمرار بزرگ</span></h2>
         <p>برای اینکه مطالعه به بخشی از برنامهٔ روزانه‌مان تبدیل شود، یک برنامهٔ تدریجی در نظر گرفته‌ایم:</p>
@@ -251,13 +286,11 @@
         </ul>
         <p>این میزان مطالعه برای اعضایی است که نخستین بار در باشگاه ثبت‌نام می‌کنند. برنامهٔ اعضای دوره‌های بعد، مطابق آیین‌نامهٔ اختصاصی باشگاه تعیین خواهد شد.</p>
       </section>
-
       <section class="section">
         <h2>🧩 <span class="heading-text">۳. هر روز، یک مأموریت!</span></h2>
         <p>هر روز یک مأموریت مطالعاتی در کانال منتشر می‌شود که پاسخ‌دادن به آن برای همهٔ اعضا الزامی است.</p>
         <p>نگران نباشید! قرار نیست با سؤال‌های پیچیده و امتحان‌های سخت روبه‌رو شوید؛ مأموریت‌ها فرصتی هستند تا کمی دقیق‌تر به کتاب نگاه کنیم، درباره‌اش فکر کنیم و برداشت خودمان را با دیگران به اشتراک بگذاریم.</p>
       </section>
-
       <section class="section">
         <h2>📝 <span class="heading-text">۴. گزارش روزانه؛ ثبت قدم‌های رویش</span></h2>
         <p>پس از مطالعه، باید گزارش روزانهٔ خود را در قسمت نظرات (کامنت‌های) پست همان روز در کانال باشگاه ارسال کنید.</p>
@@ -271,13 +304,11 @@
           <li>پاسخ به مأموریت مطالعاتی همان روز</li>
         </ol>
       </section>
-
       <section class="section">
         <h2>⏰ <span class="heading-text">۵. نظم در مطالعه؛ همراه با فرصت جبران</span></h2>
         <p>برای انجام سهمیهٔ روزانه، ۲۴ ساعت فرصت دارید. اگر به هر دلیلی نتوانستید در این بازه سهمیهٔ خود را تکمیل کنید، ۲۴ ساعت دیگر برای جبران فرصت خواهید داشت.</p>
         <p>در صورت تکمیل‌نشدن سهمیه در مهلت دوم، یک اخطار ثبت می‌شود. توجه داشته باشید که دریافت سه اخطار در طول یک ماه، به حذف عضویت از باشگاه منجر خواهد شد.</p>
       </section>
-
       <section class="section">
         <h2>🏅 <span class="heading-text">۶. بخوان، امتیاز بگیر!</span></h2>
         <p>در رویش، استمرار و تلاش شما دیده می‌شود:</p>
@@ -289,29 +320,24 @@
         <p>در نتیجه، با انجام منظم تمام سهمیه‌ها و کسب امتیازهای تشویقی، می‌توانید در هر ماه حداکثر ۱۷۰ امتیاز به دست آورید.</p>
         <p>امتیازهای کسب‌شده به ماه‌های بعد منتقل می‌شوند و با رسیدن به حدنصاب‌های مشخص، نشان‌های اختصاصی رویش را دریافت خواهید کرد. در پایان هر ماه نیز سه عضو برتر معرفی می‌شوند.</p>
       </section>
-
       <section class="section">
         <h2>🎁 <span class="heading-text">۷. برندهٔ جایزه باش!</span></h2>
         <p>شاید برندهٔ جایزهٔ این ماه، شما باشید!</p>
         <p>در پایان هر ماه، جوایز ویژه‌ای به اعضای باشگاه اهدا می‌شود تا تلاش و همراهی شما با رویش، با خاطره‌ای شیرین همراه شود.</p>
         <p>پس مطالعه کنید، همراه رویش بمانید و شانس خود را برای برنده‌شدن امتحان کنید!</p>
       </section>
-
       <section class="section">
         <h2>🌿 <span class="heading-text">۸. فراتر از کتاب‌خوانی!</span></h2>
         <p>رویش فقط به خواندن و گزارش‌دادن محدود نمی‌شود! در کنار برنامهٔ اصلی، دورهمی‌های دوستانه، نشست‌های کتاب‌خوانی، معرفی و تبادل کتاب و فعالیت‌های فرهنگی و خلاقانه نیز خواهیم داشت.</p>
         <p>اعضا می‌توانند در ایده‌پردازی، طراحی و اجرای این برنامه‌ها مشارکت کنند.</p>
       </section>
-
       <section class="section">
         <h2>👨‍👩‍👧 <span class="heading-text">۹. عضویت و همراهی</span></h2>
         <ul>
           <li>عضویت برای تمام علاقه‌مندان به کتاب و مطالعه، از گروه‌های سنی مختلف، امکان‌پذیر است.</li>
-          <li>در رویش، اعضای یک خانواده می‌توانند با پرداخت یک حق عضویت مشترک همراه ما باشند؛ البته ثبت‌نام و گزارش مطالعاتی هر فرد باید به‌صورت جداگانه انجام شود.</li>
           <li>حق عضویت ماهانه ۵۰ هزار تومان است.</li>
         </ul>
       </section>
-
       <section class="closing">
         <p>اگر همهٔ موارد را مطالعه کرده‌اید و با شرایط عضویت موافق هستید، خوشحال می‌شویم شما را در جمع رویش ببینیم.</p>
         <p class="slogan">رویش؛ از دانایی تا توانایی، از استعداد تا شکوفایی 🌱</p>
